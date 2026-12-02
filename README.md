@@ -1,4 +1,4 @@
-# RabTech Task 3 — Core Java OOP, Collections Framework & Exception Hierarchy
+# Task 3 — Core Java OOP, Collections Framework & Exception Hierarchy
 
 Java 17 business management engine covering OOP inheritance, abstract classes, encapsulation, Java records, generic List/Set/Map collections, Streams, Lambdas, custom checked/unchecked exceptions, and JUnit 5 tests.
 
