@@ -3,21 +3,25 @@
 Java 17 business management engine covering OOP inheritance, abstract classes, encapsulation, Java records, generic List/Set/Map collections, Streams, Lambdas, custom checked/unchecked exceptions, and JUnit 5 tests.
 
 ## Requirements
+
 - JDK 17+
 - Maven 3.8+
 
 ## Run
+
 ```bash
 mvn clean compile
 java -cp target/classes com.rabtech.business.Main
 ```
 
 ## Run tests
+
 ```bash
 mvn test
 ```
 
 ## Structure
+
 - `domain/`: abstract Person, Employee entity, Department and EmployeeSummary records
 - `service/`: business rules and List/Set/Map management
 - `util/`: reusable generic sorting and filtering methods
@@ -25,6 +29,7 @@ mvn test
 - `src/test/`: JUnit 5 test suites
 
 ## What is demonstrated?
+
 - Encapsulation: private fields and controlled accessors in domain classes.
 - Inheritance and abstraction: Employee extends abstract Person.
 - Records: Department and EmployeeSummary.
